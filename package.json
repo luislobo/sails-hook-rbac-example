@@ -9,19 +9,19 @@
     "@sailshq/lodash": "^3.10.3",
     "@sailshq/socket.io-redis": "^5.2.0",
     "connect-redis": "^6.0.0",
-    "grunt": "^1.4.1",
-    "sails": "^1.4.3",
+    "grunt": "^1.5.3",
+    "sails": "^1.5.17",
     "sails-hook-grunt": "^4.0.0",
     "sails-hook-orm": "^3.0.2",
     "sails-hook-rbac": "0.0.1",
-    "sails-hook-sockets": "^2.0.0",
+    "sails-hook-sockets": "^3.0.2",
     "sails-mongo": "^2.0.0",
-    "sanitize-html": "^2.4.0",
-    "validator": "^13.6.0"
+    "sanitize-html": "^2.12.1",
+    "validator": "^13.15.35"
   },
   "devDependencies": {
-    "eslint": "5.16.0",
-    "nodemon": "2.0.7"
+    "eslint": "10.1.0",
+    "nodemon": "2.0.22"
   },
   "scripts": {
     "start-dev": "docker-compose up -d & NODE_ENV=development nodemon app.js",
